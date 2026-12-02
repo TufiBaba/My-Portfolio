@@ -700,8 +700,7 @@ img { max-width: 100%; display: block; }
   font-family: var(--font-mono);
   font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.06em;
   color: var(--accent-bright);
   background: rgba(4, 12, 32, 0.78);
   backdrop-filter: blur(10px);
@@ -957,8 +956,7 @@ body.modal-open { overflow: hidden; }
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
+  letter-spacing: 0.06em;
   color: var(--accent-bright);
   background: var(--accent-dim);
   border: 1px solid rgba(56, 210, 255, 0.34);
@@ -1144,7 +1142,11 @@ body.modal-open { overflow: hidden; }
 }
 
 .gallery-grid.mixed {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.gallery-grid.mixed .gallery-card.is-portrait {
+  grid-column: span 4;
 }
 
 .gallery-card {
@@ -1177,6 +1179,14 @@ body.modal-open { overflow: hidden; }
   grid-column: span 2;
 }
 
+.gallery-card.span-7 {
+  grid-column: span 7;
+}
+
+.gallery-card.span-5 {
+  grid-column: span 5;
+}
+
 .gallery-thumb {
   width: 100%;
   overflow: hidden;
@@ -1197,11 +1207,20 @@ body.modal-open { overflow: hidden; }
 }
 
 .gallery-card.is-sheet .gallery-thumb {
-  aspect-ratio: 16 / 10;
+  position: relative;
+  flex-grow: 1;
+  aspect-ratio: 4 / 3;
   background: #0b1630;
 }
 
+.gallery-card.is-sheet.is-sheet-square .gallery-thumb {
+  aspect-ratio: 1 / 1;
+  background: #202139;
+}
+
 .gallery-card.is-sheet .gallery-thumb img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -1472,6 +1491,9 @@ body.modal-open { overflow: hidden; }
 
   .gallery-grid.landscape { grid-template-columns: 1fr; }
   .gallery-grid.mixed { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-grid.mixed .gallery-card.span-7,
+  .gallery-grid.mixed .gallery-card.span-5 { grid-column: 1 / -1; }
+  .gallery-grid.mixed .gallery-card.is-portrait { grid-column: span 1; }
 
   .lightbox { padding: 20px 14px; }
   .lightbox-prev { left: 10px; }

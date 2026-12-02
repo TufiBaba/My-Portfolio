@@ -4,35 +4,35 @@
 
 const projectData = {
   'tower-ascent': {
-    engine: 'Unity 6 (URP 2D)',
-    platform: 'Android · 9:20 Dikey Mobil',
+    engine: 'Unity',
+    platform: 'Android · Dikey Mobil',
     title: 'Tower Ascent',
     tagline:
       '35 el yapımı dikey kule, çok evreli boss savaşları, kalıcı yetenek ilerlemesi ve yükselen lavlı Sonsuz Kule moduyla mobil 2D platformer.',
     image: 'images/TowerAscent/showcase/cover.png',
     imageAlt: 'Tower Ascent — Ana Menü, Kule Tırmanışı ve Fırtına Gözcüsü',
     about:
-      'Tower Ascent, dikey mobil ekran ve dokunmatik kontroller için sıfırdan tasarlanmış tek oyunculu minimalist bir 2D platformer projesidir. Pastel Cozy Minimalist Fantasy sanat yönüyle net silüetler sunan oyun; 35 el yapımı kulelik kampanyası boyunca oyuncuya hareketli, kaybolan ve zıplatıcı platformlar, anahtarlı kapılar ve yapışkan duvarlar üzerinden giderek derinleşen bir ustalık yolculuğu sunar. Normal kulelerde düşmek can kaybettirmez, yükseklik kaybettirir; zirvelerdeki koruyucu boss karşılaşmalarında ise net telegrafları okuyup yalnızca savunmasız evrede üstten basma (stomp) ile hasar verilir.',
+      'Tower Ascent, dikey mobil ekran ve dokunmatik kontroller için sıfırdan tasarlanmış tek oyunculu bir 2D platformer projesidir. Pastel ve okunaklı görsel yönüyle 35 el yapımı kulelik kampanya boyunca hareketli, kaybolan ve zıplatıcı platformlar, anahtarlı kapılar ve yapışkan duvarlar üzerinden giderek derinleşen bir ustalık eğrisi sunar. Normal kulelerde düşmek can yerine yükseklik kaybettirirken, zirve karşılaşmalarında saldırı telegraflarını okuyarak yalnızca savunmasız anlarda bosslara hasar verilir.',
     arch: [
       {
-        label: '35 El Yapımı Kule & Risk–Ödül Tasarımı',
+        label: '35 El Yapımı Kule & Risk–Ödül Kurgusu',
         desc:
-          'Dar dikey kamera çerçevesinde (orthographicSize 7) tasarlanan her kule sabit katalog kimliğine sahiptir. Güvenli ana rotalar ile daha yüksek icra gerektiren ama ölçülebilir zaman/mesafe kazandıran isteğe bağlı kestirme rotalar bir arada kurgulanmıştır.'
+          'Dar dikey formatta kurgulanan 35 kulelik kampanya boyunca mekanikler oyuncuya kademeli olarak tanıtılır. Güvenli ana rotalar ile daha yüksek ustalık isteyen ancak zaman ve mesafe avantajı sağlayan isteğe bağlı kestirme yollar dengeli biçimde bir arada sunulur.'
       },
       {
-        label: 'Evrimleşen Boss Sistemi & Stomp Doğrulaması',
+        label: 'Çok Evreli Boss Karşılaşmaları',
         desc:
-          'Çakıl Koruyucusu, Rüzgâr Mührü Koruyucusu, 2 evreli ara boss Fırtına Gözcüsü ve 35. kule final bossu Kadim Fırtına Muhafızı modüler bir durum makinesi (Intro, Telegraph, Attack, Vulnerable, Recovery) ile çalışır. Hasar yalnızca savunmasız evrede, üst stomp hitbox\'ına aşağı yönlü geçerli temasla işlenir.'
+          'Çakıl Koruyucusu, Rüzgâr Mührü Koruyucusu, iki evreli ara boss Fırtına Gözcüsü ve final bossu Son Muhafız; okunabilir saldırı telegrafları ve yalnızca savunmasız evrede üstten basma (stomp) mekaniği üzerine tasarlanmıştır.'
       },
       {
-        label: 'Kalıcı Yetenekler & Sonsuz Kule Modu',
+        label: 'Kalıcı Yetenek İlerlemesi & Sonsuz Kule',
         desc:
-          'Çift Zıplama, Duvar Tutunma/Zıplaması ve duvara tutununca çift zıplama yenileme yetenekleri kampanya ilerlemesiyle kalıcı olarak açılır ve eski kulelerde de kullanılır. Final boss sonrası açılan Sonsuz Kule, tohumlu prosedürel bölümler ve hızlanan lav mekaniğiyle rekor takibi sunar.'
+          'Kampanya boyunca açılan Çift Zıplama ve Duvar Tutunma/Zıplama yetenekleri önceki kulelerde de kullanılabilerek tekrar oynanabilirlik sağlar. Final boss zaferi sonrasında açılan Sonsuz Kule modu ise yükselen lav baskısı altında rekor odaklı bir deneyim sunar.'
       },
       {
-        label: 'Şema v3 Kayıt, TR/EN Yerelleştirme & Mobil Optimizasyon',
+        label: 'Oyuncu Deneyimi & Erişilebilirlik',
         desc:
-          'Geriye uyumlu atomik yerel kayıt şeması (ilerleme, yetenekler, ayarlar, Sonsuz Kule rekoru), merkezi TR/EN dil kataloğu, bağlamsal öğretici kartlar/Yardım menüsü ve Galaxy A33 üzerinde 60 FPS hedefli IL2CPP ARM64 derleme altyapısı.'
+          'Dikey mobil kullanıma uygun dokunmatik kontroller, oyuncuyu bunaltmayan bağlamsal öğretici kartlar, Yardım menüsü ve kalıcı Türkçe/İngilizce dil desteğiyle akıcı bir kullanıcı deneyimi hedeflenmiştir.'
       }
     ],
     galleryMode: 'mixed',
@@ -41,18 +41,18 @@ const projectData = {
         thumb: 'images/TowerAscent/4.2.png',
         full: 'images/TowerAscent/4.2.png',
         caption: 'Fırtına Gözcüsü — Boss Konsept, Evreler & Saldırı Efekt Sayfası',
-        layout: 'is-sheet span-2'
+        layout: 'is-sheet span-7'
       },
       {
         thumb: 'images/TowerAscent/4.1.png',
         full: 'images/TowerAscent/4.1.png',
         caption: 'Çakıl Koruyucusu — Telegraf & Stomp Hedefi',
-        layout: 'is-sheet'
+        layout: 'is-sheet is-sheet-square span-5'
       },
       {
         thumb: 'images/TowerAscent/showcase/menu.png',
         full: 'images/TowerAscent/01-ana-menu.png',
-        caption: 'Ana Menü — Pastel Cozy Arayüz',
+        caption: 'Ana Menü — Pastel Minimalist Arayüz',
         layout: 'is-portrait'
       },
       {
@@ -86,49 +86,49 @@ const projectData = {
         layout: 'is-portrait'
       }
     ],
-    software: ['Unity 6000.3', 'URP 2D', 'C#', 'Input System', 'IL2CPP ARM64'],
+    software: ['Unity', 'C#'],
     features: [
       '35 el yapımı dikey kampanya kulesi',
-      '4 farklı boss karşılaşması & 2 evreli savaşlar',
-      'Double Jump & Wall Grab / Wall Jump ilerlemesi',
-      'Yükselen lavlı prosedürel Sonsuz Kule modu',
-      'Merkezi TR / EN yerelleştirme & Yardım sistemi',
-      'Şema v3 atomik yerel kayıt & 60 FPS Android hedefi'
+      '4 farklı boss karşılaşması ve çok evreli savaşlar',
+      'Kalıcı Çift Zıplama ve Duvar Zıplaması yetenek ilerlemesi',
+      'Yükselen lav mekaniğine sahip Sonsuz Kule modu',
+      'Bağlamsal öğretici kartlar ve Yardım sistemi',
+      'Türkçe ve İngilizce dil desteği'
     ],
-    roles: ['Game Design', 'Level Design', 'C# Programlama', 'UI / UX'],
-    status: 'Aktif Geliştirme (v1.3)'
+    roles: ['Game Design', 'Level Design', 'Sistem Tasarımı', 'UI / UX'],
+    status: 'Geliştirme Aşamasında'
   },
 
   'ashen-desert': {
-    engine: 'Unity (URP 2D)',
+    engine: 'Unity',
     platform: 'PC · Klavye & Gamepad',
     title: 'Ashen Desert',
     tagline:
-      'Hollow Knight ve Blasphemous esinli; keskin kontroller, yüksek riskli parry savaşları ve HD-2D hacimsel ışıklandırmalı 2D pixel art micro-vania.',
+      'Hollow Knight ve Blasphemous esinli; keskin kontroller, yüksek riskli parry savaşları ve birbirine bağlı bölgelerle kurgulanan 2D pixel art micro-vania.',
     image: 'images/AshenDesert/03_kul_colu_kirik_ay.png',
     imageAlt: 'Ashen Desert — Kırık Ay altında Kül Çölü',
     about:
-      'Ashen Desert; yüksek risk–yüksek çeviklik, hissedilebilir yetenek gelişimi ve taktiksel tılsım (charm) adaptasyonu direkleri üzerine kurulu bir 2D aksiyon platformer / micro-vania oyunudur. Oyuncu; karanlık Açılış Mağarası\'ndan çıkıp kırık ayın altındaki Kül Çölü\'ne ve oradan Mühürlü Şehir\'e uzanan birbirine bağlı bölgelerde savaşır. Piksel art çizimler, Octopath Traveler esinli HD-2D ışıklandırma, otomatik normal map gölgelendirme ve yumuşak hacimsel ışık hüzmeleriyle derinlik kazanır.',
+      'Ashen Desert; yüksek risk–yüksek çeviklik, hissedilebilir yetenek gelişimi ve taktiksel tılsım (charm) adaptasyonu ilkeleri üzerine kurulu bir 2D aksiyon platformer / micro-vania oyunudur. Oyuncu; karanlık Açılış Mağarası\'ndan çıkıp kırık ayın altındaki Kül Çölü\'ne ve Mühürlü Şehir\'e uzanan birbirine bağlı bölgelerde ilerlerken, yalnızca reflekslerini ve doğru zamanlamasını kullanarak zorlu düşmanların üstesinden gelir.',
     arch: [
       {
-        label: 'Keskin 3C Fiziği & Yüksek Riskli Parry Savaşı',
+        label: 'Çekirdek Hareket & Yüksek Riskli Savaş',
         desc:
-          'İvmesiz ve kaymasız anlık yatay hareket, 1.4x düşüş yerçekimli değişken zıplama, 0.1 sn Coyote Time & Jump Buffer. Blasphemous tarzı yere kilitlenen Parry (0.2 sn pencere, başarılı savuşturmada 2 sn sersemletme ve 0.12 sn hit-stop) ile hareketi kesmeyen yan/yukarı kılıç saldırıları.'
+          'Anında tepki veren keskin platform kontrolleri, Coyote Time ve Jump Buffer toleranslarıyla desteklenir. Yere kilitlenen yüksek riskli Parry mekaniği, doğru zamanlamada düşmanı sersemleterek taktiksel ve ödüllendirici bir savaş ritmi oluşturur.'
       },
       {
-        label: 'HD-2D Atmosfer & Otomatik Normal Map Shader',
+        label: 'Micro-Vania Dünya Yapısı & Kestirmeler',
         desc:
-          'Özel Sprite-Lit-AutoNormal HLSL shader\'ı ile normal map çizmeden silüet kenarlarından yönlü piksel gölgelendirme üretilir. Yumuşak 2D hacimsel ışık konileri (god rays), kaya gölgeleri, HDR bloom, temaya özel ışık profilleri ve Aseprite 1.3.4 Lua betikleriyle üretilen varlık hattı.'
+          'Açılış Mağarası, Kül Çölü ve Mühürlü Şehir; kırılabilir gizli duvarlar, keşifle bulunan can parçaları, ritmik giyotin geçitleri ve boss sonrası açılan iki yönlü kestirme yollarla bütünleşik bir dünya oluşturur.'
       },
       {
-        label: 'Micro-Vania Dünya Yapısı & Kestirme Mimarisi',
+        label: 'Düşman Tasarımı & Ara Boss: Baş Cellat',
         desc:
-          'Açılış Mağarası, Kül Çölü ve Mühürlü Şehir; kırılabilir gizli duvarlar, can parçaları (4 parça = +1 can), ritmik zincirli giyotin koridorları ve boss arenası arkasından açılan iki yönlü kestirme şaftlarıyla birbirine bağlanır.'
+          'Parry mekaniğini doğal biçimde öğreten Kül Cellatı ve iki fazlı ara boss Baş Cellat, net görsel ve işitsel telegraflarla oyuncunun saldırı desenlerini okuyup tepki vermesini teşvik eder; boss zaferi Dash yeteneğini açar.'
       },
       {
-        label: 'Telegraflı Düşmanlar & Ara Boss: Baş Cellat',
+        label: 'Atmosfer & Görsel Yön',
         desc:
-          'Parry öğreten Kül Cellatı ve 2 fazlı ara boss Baş Cellat (tepeden balta, yatay savuruş ve arena hamlesi; yenilince Dash yeteneğini açar) net görsel ve işitsel telegraflarla oyuncuyu ezber değil refleksle okumaya yönlendirir.'
+          'El yapımı pixel art sahneler; hacimsel mağara ışık hüzmeleri, yönlü 2D gölgelendirme ve bölgelere özel gün batımı/mağara ışık profilleriyle derinlikli bir atmosfer kazanır.'
       }
     ],
     galleryMode: 'landscape',
@@ -136,7 +136,7 @@ const projectData = {
       {
         thumb: 'images/AshenDesert/02_magara_isik_huzmeleri.png',
         full: 'images/AshenDesert/02_magara_isik_huzmeleri.png',
-        caption: 'Açılış Mağarası — Hacimsel 2D Işık Hüzmeleri & Kaya Gölgeleri',
+        caption: 'Açılış Mağarası — Hacimsel Işık Hüzmeleri & Gölgeler',
         layout: 'is-landscape'
       },
       {
@@ -154,7 +154,7 @@ const projectData = {
       {
         thumb: 'images/AshenDesert/07_muhurlu_sehir_giyotinler.png',
         full: 'images/AshenDesert/07_muhurlu_sehir_giyotinler.png',
-        caption: 'Giyotin Geçidi — Ritmik Zincirli Tuzak Tasarımı',
+        caption: 'Giyotin Geçidi — Ritmik Tuzak Tasarımı',
         layout: 'is-landscape'
       },
       {
@@ -164,17 +164,17 @@ const projectData = {
         layout: 'is-landscape span-full'
       }
     ],
-    software: ['Unity', 'URP 2D', 'C#', 'HLSL Shader', 'Aseprite (Lua)', 'pixelfx'],
+    software: ['Unity', 'C#', 'Aseprite'],
     features: [
-      'İvmesiz keskin hareket, Coyote Time & Jump Buffer',
-      'Blasphemous tarzı yüksek riskli Parry & hit-stop',
-      'Hollow Knight modeli can, kaynak ve iyileşme sistemi',
-      'Otomatik normal map & hacimsel 2D ışık hüzmeleri',
-      'Gizli duvarlar, ritmik giyotinler ve kestirme şaftları',
-      '2 fazlı Baş Cellat ara boss savaşı & Dash ödülü'
+      'Keskin 2D platform kontrolleri (Coyote Time & Jump Buffer)',
+      'Yüksek riskli Parry, Dash ve yönlü kılıç saldırıları',
+      'Keşif odaklı can parçaları ve kaynakla iyileşme sistemi',
+      'Birbirine bağlı bölgeler, gizli duvarlar ve kestirmeler',
+      'Ritmik giyotin tuzakları ve 2 fazlı Baş Cellat boss savaşı',
+      'Atmosferik 2D ışıklandırma ve el yapımı pixel art'
     ],
-    roles: ['Game Design', 'Level Design', 'C# & Shader', 'Pixel Art Pipeline'],
-    status: 'Oynanabilir Demo / Geliştirmede'
+    roles: ['Game Design', 'Level Design', 'Savaş Tasarımı', 'Prototipleme'],
+    status: 'Oynanabilir Demo'
   }
 };
 
