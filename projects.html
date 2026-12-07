@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeler | Burak Tufan — Game &amp; Level Designer</title>
+  <meta name="description" content="Burak Tufan — Game Design ve Level Design projelerinin tamamı.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-projects">
+
+  <!-- Atmospheric Lifeblood spores -->
+  <div class="lifeblood-spores" id="lifeblood-spores" aria-hidden="true"></div>
+
+  <!-- ── NAV ─────────────────────────────────────────── -->
+  <nav class="nav">
+    <a href="index.html#home" class="nav-brand">
+      <span class="nav-gem" aria-hidden="true"></span>
+      <span class="nav-name">Burak Tufan</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Ana Sayfa</a></li>
+      <li><a href="index.html#about">Hakkımda</a></li>
+      <li><a href="projects.html" class="active" aria-current="page">Projeler</a></li>
+      <li><a href="index.html#contact">İletişim</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── PROJECTS ARCHIVE HEADER ─────────────────────── -->
+  <header class="archive-header">
+    <div class="pg-container">
+      <a href="index.html" class="back-link">
+        <span aria-hidden="true">&larr;</span>
+        <span>Ana Sayfaya Dön</span>
+      </a>
+
+      <div class="archive-hero-card">
+        <p class="hero-kicker">PROJE ARŞİVİ</p>
+        <h1 class="archive-title">Tüm Projeler</h1>
+        <p class="archive-lead">
+          Oyun tasarımı, bölüm kurgusu, sistem prototipleri ve oynanabilir demolar.
+          Herhangi bir projeye tıklayarak tasarım detaylarını ve ekran görüntülerini inceleyebilirsin.
+        </p>
+
+        <div class="archive-toolbar">
+          <span class="archive-count" id="projects-count"></span>
+          <div class="filter-bar" id="projects-filters" role="group" aria-label="Motor filtresi"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── ALL PROJECTS GRID ───────────────────────────── -->
+  <main class="pg-section archive-main">
+    <div class="pg-container">
+      <div class="projects-grid" id="projects-grid" data-projects-mode="all"></div>
+
+      <div class="archive-footer-cta reveal">
+        <p class="archive-footer-text">
+          Yeni projeler, oyun tasarımı veya bölüm tasarımı üzerine iş birlikleri için ulaşabilirsin.
+        </p>
+        <div class="archive-footer-actions">
+          <a href="index.html#contact" class="btn btn-outline">İletişime Geç</a>
+          <a href="index.html" class="btn btn-subtle">Ana Sayfaya Dön</a>
+        </div>
+        <p class="footer-copy">&copy; 2026 Burak Tufan</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════
+       PROJECT DETAIL MODAL
+  ══════════════════════════════════════════════════ -->
+  <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal" id="modal">
+
+      <div class="modal-topbar">
+        <div class="modal-topbar-meta">
+          <span class="detail-engine-badge" id="modal-engine"></span>
+          <span class="detail-platform-badge" id="modal-platform"></span>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+               stroke-linecap="round" width="18" height="18">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-inner" id="modal-inner">
+
+        <div class="modal-hero">
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-tagline" id="modal-tagline"></p>
+          <div class="modal-banner" id="modal-banner">
+            <img id="modal-banner-img" src="" alt="">
+          </div>
+        </div>
+
+        <div class="modal-layout">
+
+          <main class="modal-main">
+            <section class="modal-section">
+              <h3 class="detail-section-title">Proje Hakkında</h3>
+              <p class="detail-text" id="modal-about"></p>
+            </section>
+
+            <section class="modal-section">
+              <h3 class="detail-section-title">Tasarım Yaklaşımı</h3>
+              <div class="arch-list" id="modal-arch"></div>
+            </section>
+
+            <section class="modal-section">
+              <h3 class="detail-section-title">Ekran Görüntüleri &amp; Görseller</h3>
+              <p class="gallery-hint">Büyütmek için herhangi bir görsele tıklayın.</p>
+              <div class="gallery-grid" id="modal-gallery"></div>
+            </section>
+          </main>
+
+          <aside class="modal-sidebar">
+            <div class="sidebar-block">
+              <h4 class="sidebar-block-title">Teknoloji &amp; Araçlar</h4>
+              <div class="tags" id="modal-software"></div>
+            </div>
+            <div class="sidebar-block">
+              <h4 class="sidebar-block-title">Öne Çıkan Özellikler</h4>
+              <ul class="feature-list" id="modal-features"></ul>
+            </div>
+            <div class="sidebar-block">
+              <h4 class="sidebar-block-title">Rolüm</h4>
+              <div class="tags" id="modal-roles"></div>
+            </div>
+            <div class="sidebar-block">
+              <h4 class="sidebar-block-title">Durum</h4>
+              <span class="status-badge" id="modal-status"></span>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       FULL-SCREEN IMAGE LIGHTBOX
+  ══════════════════════════════════════════════════ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Görsel önizleme">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Önizlemeyi kapat">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" width="20" height="20">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Önceki görsel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+        <polyline points="15 18 9 12 15 6"/>
+      </svg>
+    </button>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <p class="lightbox-caption">
+      <span class="lightbox-counter" id="lightbox-counter"></span>
+      <span id="lightbox-text"></span>
+    </p>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Sonraki görsel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+        <polyline points="9 18 15 12 9 6"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="projects-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

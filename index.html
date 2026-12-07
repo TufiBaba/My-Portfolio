@@ -105,73 +105,13 @@
   <section class="pg-section" id="projects">
     <div class="pg-container">
       <span class="sec-num reveal">02 / PROJELER</span>
-      <h2 class="sec-title reveal">Projeler</h2>
-      <div class="projects-grid">
-
-        <!-- Tower Ascent -->
-        <article class="project-card reveal" role="button" tabindex="0"
-                 data-project="tower-ascent"
-                 aria-label="Tower Ascent proje detaylarını aç">
-          <div class="pc-media">
-            <img src="images/TowerAscent/showcase/cover.png"
-                 alt="Tower Ascent — Ana Menü, Kule Tırmanışı ve Fırtına Gözcüsü Boss"
-                 loading="eager">
-            <div class="pc-media-badges">
-              <span class="pc-engine-pill">Unity · Android</span>
-              <span class="pc-genre-pill">2D Dikey Platformer</span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <div class="pc-head">
-              <h3 class="pc-name">Tower Ascent</h3>
-              <span class="pc-arrow" aria-hidden="true">&rarr;</span>
-            </div>
-            <p class="pc-desc">
-              35 el yapımı dikey kule, çok evreli boss karşılaşmaları, kalıcı yetenek ilerlemesi
-              ve yükselen lavlı Sonsuz Kule moduyla mobil odaklı 2D platformer.
-            </p>
-            <div class="pc-tags">
-              <span class="ptag">Mobil</span>
-              <span class="ptag">Pastel 2D</span>
-              <span class="ptag">Boss Savaşları</span>
-              <span class="ptag">Rahatlatıcı</span>
-            </div>
-            <span class="pc-cta">Detayları ve ekran görüntülerini incele &rarr;</span>
-          </div>
-        </article>
-
-        <!-- Ashen Desert -->
-        <article class="project-card reveal" role="button" tabindex="0"
-                 data-project="ashen-desert"
-                 aria-label="Ashen Desert proje detaylarını aç">
-          <div class="pc-media">
-            <img src="images/AshenDesert/03_kul_colu_kirik_ay.png"
-                 alt="Ashen Desert — Kırık Ay altında Kül Çölü ve şövalye"
-                 loading="eager">
-            <div class="pc-media-badges">
-              <span class="pc-engine-pill">Unity · PC</span>
-              <span class="pc-genre-pill">2D Aksiyon / Micro-Vania</span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <div class="pc-head">
-              <h3 class="pc-name">Ashen Desert</h3>
-              <span class="pc-arrow" aria-hidden="true">&rarr;</span>
-            </div>
-            <p class="pc-desc">
-              Hollow Knight ve Blasphemous esinli; yüksek riskli parry savaşları, birbirine bağlı
-              bölgeler ve atmosferik 2D ışıklandırmayla kurgulanmış pixel art aksiyon platformer.
-            </p>
-            <div class="pc-tags">
-              <span class="ptag">Micro-Vania</span>
-              <span class="ptag">Pixel Art</span>
-              <span class="ptag">Savaş Sistemi</span>
-              <span class="ptag">Keşif</span>
-            </div>
-            <span class="pc-cta">Detayları ve ekran görüntülerini incele &rarr;</span>
-          </div>
-        </article>
-
+      <h2 class="sec-title reveal">Öne Çıkan Projeler</h2>
+      <div class="projects-grid" id="projects-grid" data-projects-mode="featured"></div>
+      <div class="projects-footer reveal">
+        <a href="projects.html" class="btn btn-filled projects-all-btn">
+          <span>Tüm Projeleri İncele</span>
+          <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+        </a>
       </div>
     </div>
   </section>
@@ -347,6 +287,7 @@
     </button>
   </div>
 
+  <script src="projects-data.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
