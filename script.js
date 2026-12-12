@@ -1,9 +1,15 @@
+// Respect reduced-motion: gameplay clips stay on their poster frame.
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+}
+
 // Click any .zoomable image to view it full screen; the figure's caption comes along.
+const english = document.documentElement.lang === 'en';
 const lightbox = document.createElement('dialog');
 lightbox.className = 'lightbox';
-lightbox.setAttribute('aria-label', 'Görsel önizleme');
+lightbox.setAttribute('aria-label', english ? 'Image preview' : 'Görsel önizleme');
 lightbox.innerHTML = `
-  <button class="lightbox-close" type="button">Kapat ✕</button>
+  <button class="lightbox-close" type="button">${english ? 'Close' : 'Kapat'} ✕</button>
   <div class="lightbox-inner">
     <img alt="">
     <p class="lightbox-caption"></p>

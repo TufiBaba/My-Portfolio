@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tower Ascent · Burak Tufan</title>
+  <meta name="description" content="Tower Ascent: a 35-tower 2D platformer for portrait mobile. Game design, level design, 2D art and UI/UX by Burak Tufan.">
+  <link rel="canonical" href="https://tufibaba.github.io/My-Portfolio/en/tower-ascent.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tower Ascent · Burak Tufan">
+  <meta property="og:description" content="A 35-tower platformer built for portrait mobile.">
+  <meta property="og:url" content="https://tufibaba.github.io/My-Portfolio/en/tower-ascent.html">
+  <meta property="og:image" content="https://tufibaba.github.io/My-Portfolio/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="tr" href="https://tufibaba.github.io/My-Portfolio/tower-ascent.html">
+  <link rel="alternate" hreflang="en" href="https://tufibaba.github.io/My-Portfolio/en/tower-ascent.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html">Burak Tufan<span>.</span></a>
+      <nav class="topnav" aria-label="Main menu">
+        <a href="index.html#projeler">Projects</a>
+        <a href="index.html#hakkimda">About</a>
+        <a href="index.html#iletisim">Contact</a>
+        <a class="lang" href="../tower-ascent.html" hreflang="tr" lang="tr">TR</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="case-head">
+      <div class="wrap">
+        <a class="back-link" href="index.html#projeler">← Projects</a>
+        <h1>Tower Ascent</h1>
+        <p class="case-pitch">A vertical platformer played with two thumbs that deepens as you climb.</p>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Solo developer</dd></div>
+          <div><dt>Platform</dt><dd>Android, portrait</dd></div>
+          <div><dt>Engine</dt><dd>Unity</dd></div>
+          <div><dt>Status</dt><dd>Release-ready beta</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <figure class="case-cover phones">
+        <img src="../assets/img/tower-ascent/tower-34.webp" width="720" height="1600" alt="Climbing Tower 34">
+        <img src="../assets/img/tower-ascent/menu.webp" width="720" height="1600" alt="Main menu">
+        <img src="../assets/img/tower-ascent/boss-final.webp" width="720" height="1600" alt="Last Guardian boss fight">
+      </figure>
+
+      <div class="numbers">
+        <div><b>35</b><span>handmade towers</span></div>
+        <div><b>4</b><span>boss fights</span></div>
+        <div><b>2</b><span>permanent abilities</span></div>
+        <div><b>TR/EN</b><span>localization</span></div>
+      </div>
+
+      <section class="beat">
+        <div class="beat-text">
+          <span class="kicker">Core loop</span>
+          <h2>Falling costs height, not health.</h2>
+          <p>A missed jump costs time and distance. Trial and error stays cheap on mobile; health only matters in the boss arena.</p>
+        </div>
+        <div class="shots two">
+          <figure><video class="clip" src="../assets/video/tower-climb.mp4" poster="../assets/video/tower-climb.jpg" width="540" height="1200" autoplay muted loop playsinline preload="metadata" aria-label="In-game recording: climbing Tower 22"></video><figcaption>Tower 22 · in-game recording</figcaption></figure>
+          <figure><img class="zoomable" src="../assets/img/tower-ascent/tower-23.webp" width="720" height="1600" loading="lazy" alt="Tower 23: timed hazard"><figcaption>Tower 23</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="beat stack">
+        <div class="beat-text">
+          <span class="kicker">Level design</span>
+          <h2>Introduce alone, then test together.</h2>
+          <p>Every platform type explains itself through colour and symbol. These layouts are drawn from the game&rsquo;s own tower definition files.</p>
+        </div>
+        <div>
+          <div class="maps">
+            <figure><img class="map zoomable" src="../assets/maps/tower-22.svg" width="252" height="520" loading="lazy" alt="Tower 22 layout: introducing bounce platforms"><figcaption>22 · bounce intro</figcaption></figure>
+            <figure><img class="map zoomable" src="../assets/maps/tower-23.svg" width="252" height="580" loading="lazy" alt="Tower 23 layout: introducing timed hazards"><figcaption>23 · timed hazard</figcaption></figure>
+            <figure><img class="map zoomable" src="../assets/maps/tower-34.svg" width="252" height="880" loading="lazy" alt="Tower 34 layout: every mechanic combined"><figcaption>34 · everything combined</figcaption></figure>
+          </div>
+          <ul class="legend" aria-label="Layout colours">
+            <li><i style="background:#a7c3e8"></i>static</li>
+            <li><i style="background:#38d2ff"></i>moving</li>
+            <li><i style="background:#8ff0c8"></i>bounce</li>
+            <li><i style="border:1.5px dashed #a7c3e8"></i>vanishing</li>
+            <li><i style="background:#ff9e80"></i>timed hazard</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="beat">
+        <div class="beat-text">
+          <span class="kicker">Boss design</span>
+          <h2>Bosses are read, not memorised.</h2>
+          <p>Every attack shows itself first, and the arena always leaves a safe place to answer from.</p>
+        </div>
+        <div class="shots two">
+          <figure><img class="zoomable" src="../assets/img/tower-ascent/boss-storm.webp" width="720" height="1600" loading="lazy" alt="Storm Watcher arena"><figcaption>Storm Watcher · Tower 25</figcaption></figure>
+          <figure><img class="zoomable" src="../assets/img/tower-ascent/boss-final.webp" width="720" height="1600" loading="lazy" alt="Last Guardian: storm charging warning"><figcaption>Last Guardian · Tower 35</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="beat">
+        <div class="beat-text">
+          <span class="kicker">UI / UX</span>
+          <h2>Warm in the menus, high contrast in the tower.</h2>
+          <p>Controls sit in the bottom corners, status in the top band. A new mechanic is explained with a single card, right when the player reaches it.</p>
+        </div>
+        <div class="shots three">
+          <figure><img class="zoomable" src="../assets/img/tower-ascent/menu.webp" width="720" height="1600" loading="lazy" alt="Main menu"><figcaption>Main menu</figcaption></figure>
+          <figure><img class="zoomable" src="../assets/img/tower-ascent/level-select.webp" width="720" height="1600" loading="lazy" alt="Level select: tower journey"><figcaption>Level select</figcaption></figure>
+          <figure><img class="zoomable" src="../assets/img/tower-ascent/hint-card.webp" width="720" height="1600" loading="lazy" alt="Hint card before the final boss"><figcaption>Hint card</figcaption></figure>
+        </div>
+      </section>
+
+      <a class="next-case" href="ashen-desert.html">
+        <div><span class="kicker">Next project</span><strong>Ashen Desert</strong></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Burak Tufan</span>
+      <a href="mailto:buraktufan002@gmail.com">buraktufan002@gmail.com</a>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

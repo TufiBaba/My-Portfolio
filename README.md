@@ -13,6 +13,8 @@ Ana odağım game design ve level design; tasarım kararlarını oynanabilir sis
 - `tower-ascent.html`, `ashen-desert.html`: görsel ağırlıklı proje sayfaları (güncel oyun içi ekran görüntüleri)
 - `assets/img/`: WebP görseller (Ashen Desert ekran görüntüleri 640×360 doğal çözünürlükte, `pixelated` ile büyütülür)
 - `assets/maps/`: oyunların kaynak verisinden (kule tanımları, oda metin haritaları) çizilmiş SVG level şemaları
+- `en/`: sayfaların İngilizce sürümü (üst menüdeki TR/EN ile geçiş)
+- `assets/video/`: oyun içi kayıtlardan kısa oynanış klipleri (H.264, sessiz döngü)
 - `style.css`, `script.js`: Lifeblood paletli stil ve görsel büyütme penceresi
 
 Derleme adımı yok; statik HTML olarak GitHub Pages'ten yayınlanır.

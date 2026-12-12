@@ -12,6 +12,8 @@
   <meta property="og:url" content="https://tufibaba.github.io/My-Portfolio/">
   <meta property="og:image" content="https://tufibaba.github.io/My-Portfolio/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="tr" href="https://tufibaba.github.io/My-Portfolio/">
+  <link rel="alternate" hreflang="en" href="https://tufibaba.github.io/My-Portfolio/en/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,6 +30,7 @@
         <a href="#projeler">Projeler</a>
         <a href="#hakkimda">Hakkımda</a>
         <a href="#iletisim">İletişim</a>
+        <a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>
       </nav>
     </div>
   </header>
@@ -57,8 +60,8 @@
 
         <a class="project" href="ashen-desert.html">
           <div class="project-media">
-            <img class="pixel" src="assets/img/ashen-desert/kul-cellati.webp" width="640" height="360"
-                 alt="Ashen Desert: kırık ayın altında Kül Cellatı baltasını kaldırmış, şövalye karşısında">
+            <video class="pixel" src="assets/video/ashen-parry.mp4" poster="assets/video/ashen-parry.jpg" width="960" height="540"
+                   autoplay muted loop playsinline aria-label="Ashen Desert oynanışı: şövalye Kül Cellatı'nın darbesini parry'leyip karşı saldırı yapıyor"></video>
           </div>
           <div>
             <span class="project-num">01</span>
@@ -73,7 +76,8 @@
 
         <a class="project flip" href="tower-ascent.html">
           <div class="project-media phones">
-            <img src="assets/img/tower-ascent/tower-22.webp" width="720" height="1600" alt="Tower Ascent: Kule 22 tırmanışı" loading="lazy">
+            <video src="assets/video/tower-climb.mp4" poster="assets/video/tower-climb.jpg" width="540" height="1200"
+                   autoplay muted loop playsinline preload="none" aria-label="Tower Ascent oynanışı: Kule 22 tırmanışı"></video>
             <img src="assets/img/tower-ascent/menu.webp" width="720" height="1600" alt="Tower Ascent ana menüsü" loading="lazy">
             <img src="assets/img/tower-ascent/boss-storm.webp" width="720" height="1600" alt="Tower Ascent: Fırtına Gözcüsü boss karşılaşması" loading="lazy">
           </div>
@@ -133,5 +137,6 @@
       <a href="#main">Başa dön ↑</a>
     </div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
