@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 370" role="img" aria-label="Ashen Desert açılış rotası oda bağlantı şeması">
+<line x1="840" y1="70" x2="970" y2="70" stroke="#ddd5c4" stroke-width="2"/>
+<line x1="60" y1="70" x2="190" y2="70" stroke="#1d1b17" stroke-width="2"/>
+<line x1="190" y1="70" x2="320" y2="70" stroke="#1d1b17" stroke-width="2"/>
+<line x1="190" y1="70" x2="190" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<path d="M238 56C 600 -30 1060 0 1100 166" fill="none" stroke="#b4441c" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="430" y="22" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="12" fill="#b4441c" text-anchor="middle">kestirme · Baş Cellat sonrası açılır</text>
+<line x1="320" y1="70" x2="450" y2="70" stroke="#1d1b17" stroke-width="2"/>
+<line x1="190" y1="190" x2="320" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<line x1="710" y1="190" x2="580" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<line x1="710" y1="190" x2="840" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<line x1="840" y1="190" x2="970" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<line x1="970" y1="190" x2="1100" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<line x1="970" y1="190" x2="905" y2="310" stroke="#1d1b17" stroke-width="2"/>
+<line x1="970" y1="190" x2="1035" y2="310" stroke="#b4441c" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="1100" y1="190" x2="1100" y2="70" stroke="#ddd5c4" stroke-width="2"/>
+<line x1="1100" y1="70" x2="970" y2="70" stroke="#ddd5c4" stroke-width="2"/>
+<line x1="970" y1="70" x2="1230" y2="70" stroke="#ddd5c4" stroke-width="2"/>
+<line x1="1230" y1="70" x2="1230" y2="190" stroke="#ddd5c4" stroke-width="2"/>
+<line x1="320" y1="190" x2="450" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<line x1="450" y1="190" x2="580" y2="190" stroke="#1d1b17" stroke-width="2"/>
+<line x1="905" y1="310" x2="1035" y2="310" stroke="#1d1b17" stroke-width="2"/>
+<rect x="14" y="48" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="60" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">K1</text>
+<text x="60" y="83" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Mağara</text>
+<rect x="144" y="48" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="190" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">K3</text>
+<text x="190" y="83" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Meydan · parry</text>
+<rect x="274" y="48" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="320" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">K4</text>
+<text x="320" y="83" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Kemer</text>
+<rect x="404" y="48" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="450" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">P4</text>
+<text x="450" y="83" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Gizli tılsım</text>
+<rect x="144" y="168" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="190" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">K5</text>
+<text x="190" y="203" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Sandık odası</text>
+<rect x="274" y="168" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="320" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">P1</text>
+<text x="320" y="203" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Ok yağmuru</text>
+<rect x="404" y="168" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="450" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">P2</text>
+<rect x="534" y="168" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="580" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">P3</text>
+<rect x="664" y="168" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="710" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">M1</text>
+<text x="710" y="203" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Kale girişi</text>
+<rect x="794" y="168" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="840" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">M2</text>
+<text x="840" y="203" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Giyotinler</text>
+<rect x="924" y="168" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="970" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">M3</text>
+<text x="970" y="203" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Dikey kuyu</text>
+<rect x="1054" y="168" width="92" height="44" rx="3" fill="#1d1b17" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="1100" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#f6f2ea" text-anchor="middle">M4</text>
+<text x="1100" y="203" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#f6f2ea" text-anchor="middle">Baş Cellat</text>
+<rect x="859" y="288" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="905" y="307" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">Z1</text>
+<text x="905" y="323" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Zindan</text>
+<rect x="989" y="288" width="92" height="44" rx="3" fill="#f6f2ea" stroke="#1d1b17" stroke-width="1.5"/>
+<text x="1035" y="307" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#1d1b17" text-anchor="middle">Z2</text>
+<text x="1035" y="323" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="10" fill="#57524a" text-anchor="middle">Tılsım</text>
+<rect x="1054" y="48" width="92" height="44" rx="3" fill="#efe9dc" stroke="#ddd5c4" stroke-width="1.5"/>
+<text x="1100" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#a39b8a" text-anchor="middle">M5</text>
+<rect x="924" y="48" width="92" height="44" rx="3" fill="#efe9dc" stroke="#ddd5c4" stroke-width="1.5"/>
+<text x="970" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#a39b8a" text-anchor="middle">M6</text>
+<rect x="794" y="48" width="92" height="44" rx="3" fill="#efe9dc" stroke="#ddd5c4" stroke-width="1.5"/>
+<text x="840" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#a39b8a" text-anchor="middle">G1</text>
+<rect x="1184" y="48" width="92" height="44" rx="3" fill="#efe9dc" stroke="#ddd5c4" stroke-width="1.5"/>
+<text x="1230" y="67" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#a39b8a" text-anchor="middle">M7</text>
+<rect x="1184" y="168" width="92" height="44" rx="3" fill="#efe9dc" stroke="#ddd5c4" stroke-width="1.5"/>
+<text x="1230" y="187" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="14" font-weight="700" fill="#a39b8a" text-anchor="middle">M8</text>
+<text x="1230" y="245" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="11" fill="#a39b8a" text-anchor="middle">Mühürlü Şehir</text><text x="1230" y="260" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="11" fill="#a39b8a" text-anchor="middle">çöl anahtarıyla açılır</text>
+</svg>

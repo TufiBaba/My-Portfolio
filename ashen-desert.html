@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashen Desert — vaka çalışması · Burak Tufan</title>
+  <meta name="description" content="Ashen Desert: parry odaklı 2D aksiyon-platformer. Açılış rotası, anotasyonlu oda haritaları, telegraf tasarımı ve çevresel yönlendirme.">
+  <link rel="canonical" href="https://tufibaba.github.io/My-Portfolio/ashen-desert.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Ashen Desert — vaka çalışması">
+  <meta property="og:description" content="Birbirine bağlı odalar, geri dönüş kestirmeleri ve okuma → zamanlama → karşılık verme üzerine kurulu savaş.">
+  <meta property="og:url" content="https://tufibaba.github.io/My-Portfolio/ashen-desert.html">
+  <meta property="og:image" content="https://tufibaba.github.io/My-Portfolio/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="index.html">Burak Tufan</a>
+      <nav class="topnav" aria-label="Ana menü">
+        <a href="index.html#isler">İşler</a>
+        <a href="index.html#yaklasim">Yaklaşım</a>
+        <a href="index.html#iletisim">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="case-head">
+      <div class="wrap">
+        <a class="back-link" href="index.html#isler">← Tüm işler</a>
+        <h1>Ashen Desert</h1>
+        <div class="case-head-grid">
+          <p class="lede">
+            Mekân tasarımı, karanlık fantezi atmosferi ve parry odaklı, zamanlama temelli bir savaş
+            sistemi üzerine kurulu 2D aksiyon-platformer. Prototipteki amaç: birbirinden ayrışan,
+            okunabilir bölgeler kurmak ve her karşılaşmada gözlem, ritim ve anlık tepkiyi ödüllendirmek.
+          </p>
+          <dl class="specs">
+            <dt>Platform</dt><dd>PC, klavye ve gamepad</dd>
+            <dt>Tür</dt><dd>Metroidvania, 2D souls-like, aksiyon-platformer</dd>
+            <dt>Motor</dt><dd>Unity</dd>
+            <dt>Rol</dt><dd>Solo geliştirici: game design, level design, 2D art, UI/UX</dd>
+            <dt>Kapsam</dt><dd>19 oda, 4 bölge, 1 ara boss</dd>
+            <dt>Durum</dt><dd>Prototip tamamlandı</dd>
+          </dl>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <figure class="case-cover">
+        <img class="pixel zoomable" src="assets/img/ashen-desert/muhurlu-sehir-cellat.webp" width="640" height="360"
+             alt="Mühürlü Şehir: gotik silüet önünde Kül Cellatı ile karşılaşma">
+      </figure>
+
+      <section class="chapter">
+        <div class="chapter-side"><span class="label">01 · Tasarım direkleri</span></div>
+        <div class="prose">
+          <h2>Ölüm her zaman oyuncunun hatası olmalı</h2>
+          <ul>
+            <li><strong>Yüksek risk, yüksek çeviklik.</strong> İvmelenme ve kayma yok: tuşa basınca anında tam hız, bırakınca anında duruş. Değişken zıplama yüksekliği, coyote time ve jump buffer zorunlu. Kontroller kusursuz olduğu için düşmanların affetmemesi adil kalıyor.</li>
+            <li><strong>Hissedilebilir gelişim.</strong> Can/hasar artışı yerine oynanışı değiştiren yetenekler. Her krallık boss'u bir sonraki bölgenin kapısını açan yeteneği veriyor.</li>
+            <li><strong>Taktiksel adaptasyon.</strong> Grind yok; tılsım dizilimi ve refleks. Tılsım slotları deneyimle değil keşif, zorlu parkur ve yan boss'larla açılıyor.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="chapter-side"><span class="label">02 · Açılış rotası</span></div>
+        <div>
+          <div class="prose">
+            <h2>Hedefi baştan göster, yolu kaybettirme</h2>
+            <p>
+              Oyun, oda oda metin haritalarıyla tasarlanıyor ve bir editör aracıyla Unity sahnelerine
+              dönüştürülüyor. Aşağıdaki şema ve oda planları bu kaynak dosyalardan birebir çizildi.
+            </p>
+            <ul>
+              <li><strong>K3 merkez.</strong> Mağaradan çıkan oyuncu meydana varıyor; buradan her yol görünüyor ama başta yalnızca biri açık.</li>
+              <li><strong>Kilitli kapı önce görülür.</strong> Şehrin mahkeme kapısı (M4) oyuncu çöle inmeden önce karşısına çıkıyor. Hedef belli; anahtarı sonra bulunacak.</li>
+              <li><strong>Boss sonrası kestirme.</strong> Baş Cellat yenilince M4'ün tepesinden K3'e inen bir kestirme açılıyor. Uzun prolog rotası tek bir geçişe kısalıyor.</li>
+              <li><strong>Zindan döngüsü.</strong> M3'ten inilen Z1–Z2 kendi içinde bir halka; sondaki tılsım ödülünden sonra açılan bir kapak oyuncuyu doğrudan M3'e geri çıkarıyor.</li>
+            </ul>
+          </div>
+          <figure>
+            <img class="map zoomable" src="assets/maps/ashen-route.svg" width="1300" height="370"
+                 alt="Açılış rotası oda bağlantı şeması: K1'den M4 Baş Cellat'a, zindan döngüsü ve kestirmeler">
+            <figcaption><b>Oda bağlantı şeması.</b> Kesikli kırmızı çizgiler kestirmeler; soluk odalar çöl anahtarıyla açılan Mühürlü Şehir.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="chapter-side"><span class="label">03 · Oda planları</span></div>
+        <div>
+          <div class="prose">
+            <h2>Her oda tek bir şey öğretir ya da sınar</h2>
+          </div>
+          <ul class="legend" aria-label="Oda planı açıklaması">
+            <li><span class="swatch"></span>zemin</li>
+            <li><span class="swatch rust"></span>tehlike / giyotin</li>
+            <li><span class="swatch diamond"></span>düşman</li>
+            <li><span class="swatch amber"></span>kapı, kapak, ödül</li>
+            <li><span class="swatch ring"></span>sunak (kayıt)</li>
+            <li>→ çıkış</li>
+          </ul>
+
+          <h3>K3 · Meydan: parry dersi</h3>
+          <figure style="margin-top:16px">
+            <img class="map zoomable" src="assets/maps/ashen-k3.svg" width="720" height="300" loading="lazy" alt="K3 oda planı">
+          </figure>
+          <ol class="notes">
+            <li>Çok yüksek bir duvar ve “belki ileride” notu: duvara tutunma kazanıldığında dönülecek yer baştan işaretleniyor.</li>
+            <li>İlk Kül Cellatı. Baltasını yavaşça kaldırarak net bir telegraf veriyor; ipucu tam bu anda parry'yi öğretiyor.</li>
+            <li>İyileşme ipucu, karşılaşmanın hemen ardında: kaynak düşmana vurarak doluyor, yani saldırganlık ödüllendiriliyor.</li>
+            <li>Kapalı kapak: şehirden gelen kestirmenin çıkışı. Oyuncu kapağı şimdi görüyor, açıldığında nereye çıktığını hemen anlıyor.</li>
+          </ol>
+
+          <h3>M2 · Giyotin koridoru: ritmi öğret, sonra boz</h3>
+          <figure style="margin-top:16px">
+            <img class="map zoomable" src="assets/maps/ashen-m2.svg" width="720" height="230" loading="lazy" alt="M2 oda planı">
+          </figure>
+          <ol class="notes">
+            <li>Tek satırlık ipucu: “Giyotinlerin ritmini izle.” Koridor tavanla sıkıştırılmış; kaçacak dikey alan yok.</li>
+            <li>İlk grup: eşit aralık, faz sırası 1-2-3-4. Bıçaklar dalga gibi iniyor, desen okunabilir.</li>
+            <li>İkinci grup: düzensiz aralık ve 1-3-2 sırası. Ezberlenen dalga burada işe yaramıyor; oyuncu her bıçağı ayrı okumak zorunda.</li>
+          </ol>
+
+          <h3>P1 · Ok yağmuru: zamanlı bölgeler</h3>
+          <figure style="margin-top:16px">
+            <img class="map zoomable" src="assets/maps/ashen-p1.svg" width="840" height="240" loading="lazy" alt="P1 oda planı">
+          </figure>
+          <ol class="notes">
+            <li>Birinci ok bölgesi, faz 0.</li>
+            <li>İkinci bölge, faz 0.4: bölgeler aynı anda değil sırayla kapanıp açılıyor.</li>
+            <li>Üçüncü bölge, faz 0.75. Her bölgede bir Fetih askeri oyuncuyu yağmurun altında oyalamaya çalışıyor.</li>
+            <li>Sunak, yağmurdan sonra: başarı hemen kayıtla ödüllendiriliyor.</li>
+          </ol>
+
+          <h3>M4 · Küçük kale: Baş Cellat arenası</h3>
+          <figure style="margin-top:16px">
+            <img class="map zoomable" src="assets/maps/ashen-m4.svg" width="640" height="300" loading="lazy" alt="M4 oda planı">
+          </figure>
+          <ol class="notes">
+            <li>Baş Cellat. Oyuncu girince arena kapıları iniyor.</li>
+            <li>Arena kapısı: karşılaşma bitene kadar sağdaki yolu kapatıyor.</li>
+            <li>Mahkeme kapısı: çöl anahtarı olmadan açılmıyor. Oyuncu onu burada, çöle inmeden görüyor.</li>
+            <li>Tepedeki çıkış, K3'e inen kestirme. Boss sonrası sağdaki sahanlıklardan tırmanılıyor.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="chapter-side"><span class="label">04 · Savaş</span></div>
+        <div>
+          <div class="prose">
+            <h2>Okuma, zamanlama, karşılık verme</h2>
+            <ul>
+              <li><strong>Parry bir taahhüt.</strong> Basıldığı an karakter yere kilitleniyor. Başarılıysa düşman sersemliyor; ıskalanırsa oyuncu darbeyi tam alıyor. Savunma pasif bekleyiş değil, aktif bir karşı hamle.</li>
+              <li><strong>Adil telegraf.</strong> Cellat ve Baş Cellat'ta silahın kaldırılma açısı, duruş değişimi ve saldırı başlangıcı belirgin silüetlerle çizildi. Ağır darbeden önce hem görsel hem işitsel uyarı var.</li>
+              <li><strong>Akıcı saldırı.</strong> Hareket halindeyken saldırmak hızı kesmiyor; vuruş hissi kısa bir hit-stop ve küçük geri tepmeyle veriliyor.</li>
+              <li><strong>Sade HUD.</strong> Sol üstte kompakt bir arayüz; oyuncunun gözü düşman animasyonunda kalıyor.</li>
+            </ul>
+          </div>
+          <figure>
+            <img class="pixel zoomable frame" src="assets/img/ashen-desert/head-executioner-telegraph.webp" width="752" height="106" loading="lazy"
+                 alt="Baş Cellat saldırı animasyonu kare kare: hazırlık, balta tepede bekleme, darbe" style="width:100%">
+            <figcaption><b>Baş Cellat, kare kare.</b> Soldan sağa: hazırlık, balta tepede bekleme (parry penceresi bu duruşla okunuyor), darbe ve toparlanma.</figcaption>
+          </figure>
+          <figure>
+            <img class="pixel zoomable" src="assets/img/ashen-desert/bas-cellat-telegraf.webp" width="640" height="360" loading="lazy" style="width:100%"
+                 alt="Baş Cellat karşılaşması: kapalı arenada saldırı telegrafı">
+            <figcaption>Baş Cellat karşılaşması: kapalı arena, net saldırı telegrafı ve zamanlama odaklı yakın dövüş.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="chapter-side"><span class="label">05 · Mekân ve atmosfer</span></div>
+        <div>
+          <div class="prose">
+            <h2>Işık, mimari ve tehlikeyle yön vermek</h2>
+            <ul>
+              <li><strong>Mağara: ışıkla yönlendirme.</strong> Tavandan süzülen huzmeler gözü hem diken tuzaklarına hem düşmanın konumuna çekiyor. Yükseklik farkları karşılaşmadan önce alanı okuma şansı veriyor.</li>
+              <li><strong>Kül Çölü: landmark.</strong> Kapalı koridorlardan açık alana geçişte kırık ay ve ufuktaki harabe kuleler güçlü bir yön duygusu kuruyor.</li>
+              <li><strong>Mühürlü Şehir: tehlike koridorları.</strong> Zincirli giyotinlerin ritmine dayalı dar koridorlar, bire bir karşılaşmaların geçtiği genişleyen meydanlarla dönüşümlü ilerliyor.</li>
+              <li><strong>Değer hiyerarşisi.</strong> Arka plan unsurları düşük kontrastlı soğuk-mor tonlarda; oynanabilir zemin ve karakterler daha keskin kenar ve değer ayrımıyla öne çıkıyor.</li>
+            </ul>
+          </div>
+          <div class="fig-grid fig-row" style="--cols: 2">
+            <figure>
+              <img class="pixel zoomable" src="assets/img/ashen-desert/magara-isik-huzmeleri.webp" width="640" height="360" loading="lazy" style="width:100%"
+                   alt="Mağara kesiti: ışık huzmeleri, diken tuzağı ve düşman">
+              <figcaption>Mağara: ışık huzmeleriyle yönlendirme ve yükseklik farkına dayalı karşılaşma.</figcaption>
+            </figure>
+            <figure>
+              <img class="pixel zoomable" src="assets/img/ashen-desert/kul-colu-kirik-ay.webp" width="640" height="360" loading="lazy" style="width:100%"
+                   alt="Kül Çölü: kırık ay ve harabe kuleler">
+              <figcaption>Kül Çölü: kırık ay odak noktası, katmanlı harabe arka planı.</figcaption>
+            </figure>
+            <figure>
+              <img class="pixel zoomable" src="assets/img/ashen-desert/muhurlu-sehir-giyotinler.webp" width="640" height="360" loading="lazy" style="width:100%"
+                   alt="Mühürlü Şehir koridoru: zincirli giyotinler">
+              <figcaption>Mühürlü Şehir: zincirli giyotinlerle zamanlama ve geçiş ritmi.</figcaption>
+            </figure>
+            <figure>
+              <img class="pixel zoomable" src="assets/img/ashen-desert/kul-colu-tirmanis.webp" width="640" height="360" loading="lazy" style="width:100%"
+                   alt="Kül Çölü'nde dikey tırmanış">
+              <figcaption>Kül Çölü: platform yüksekliği ve zemin boşluklarıyla keşif temposu.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <nav class="next-case" aria-label="Sonraki proje">
+      <div class="wrap">
+        <span class="label">Sonraki proje</span><br>
+        <a href="tower-ascent.html">Tower Ascent →</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <span>© 2026 Burak Tufan</span>
+      <a href="mailto:buraktufan002@gmail.com">buraktufan002@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
