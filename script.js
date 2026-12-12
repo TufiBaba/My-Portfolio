@@ -17,7 +17,7 @@ function openLightbox(img) {
   lightboxImg.src = img.currentSrc || img.src;
   lightboxImg.alt = img.alt;
   lightboxImg.classList.toggle('pixel', img.classList.contains('pixel'));
-  lightboxImg.style.background = img.classList.contains('map') ? '#e8e1d2' : '';
+  lightboxImg.style.background = img.classList.contains('map') ? '#07122b' : '';
   const caption = img.closest('figure')?.querySelector('figcaption');
   lightboxCaption.textContent = caption ? caption.textContent : img.alt;
   lightbox.showModal();

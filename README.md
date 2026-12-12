@@ -9,11 +9,11 @@ Ana odağım game design ve level design; tasarım kararlarını oynanabilir sis
 - **Ashen Desert**: parry odaklı 2D aksiyon-platformer, birbirine bağlı odalar ve kestirmeler. Solo, Unity, PC. → `ashen-desert.html`
 
 ## Yapı
-- `index.html`: giriş, seçili işler, yaklaşım, iletişim
-- `tower-ascent.html`, `ashen-desert.html`: vaka çalışmaları
+- `index.html`: isim ve kısa tanıtım, projeler, hakkımda, iletişim
+- `tower-ascent.html`, `ashen-desert.html`: görsel ağırlıklı proje sayfaları (güncel oyun içi ekran görüntüleri)
 - `assets/img/`: WebP görseller (Ashen Desert ekran görüntüleri 640×360 doğal çözünürlükte, `pixelated` ile büyütülür)
 - `assets/maps/`: oyunların kaynak verisinden (kule tanımları, oda metin haritaları) çizilmiş SVG level şemaları
-- `style.css`, `script.js`: stil ve görsel büyütme penceresi
+- `style.css`, `script.js`: Lifeblood paletli stil ve görsel büyütme penceresi
 
 Derleme adımı yok; statik HTML olarak GitHub Pages'ten yayınlanır.
 

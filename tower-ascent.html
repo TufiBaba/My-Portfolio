@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tower Ascent — vaka çalışması · Burak Tufan</title>
-  <meta name="description" content="Tower Ascent: dikey mobil ekran için 35 kulelik 2D platformer. Mekanik katmanlaşma, kule yerleşim şemaları, boss durum makinesi ve bağlamsal öğretme.">
+  <title>Tower Ascent · Burak Tufan</title>
+  <meta name="description" content="Tower Ascent: dikey mobil ekran için 35 kulelik 2D platformer. Game design, level design, 2D art ve UI/UX: Burak Tufan.">
   <link rel="canonical" href="https://tufibaba.github.io/My-Portfolio/tower-ascent.html">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Tower Ascent — vaka çalışması">
-  <meta property="og:description" content="35 el yapımı kule, faz tabanlı boss karşılaşmaları ve mobil dikey ekran ergonomisi.">
+  <meta property="og:title" content="Tower Ascent · Burak Tufan">
+  <meta property="og:description" content="Dikey mobil ekran için 35 kulelik bir platformer.">
   <meta property="og:url" content="https://tufibaba.github.io/My-Portfolio/tower-ascent.html">
-  <meta property="og:image" content="https://tufibaba.github.io/My-Portfolio/assets/img/tower-ascent/cover.webp">
+  <meta property="og:image" content="https://tufibaba.github.io/My-Portfolio/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;1,8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -23,10 +23,10 @@
 
   <header class="topbar">
     <div class="wrap">
-      <a class="brand" href="index.html">Burak Tufan</a>
+      <a class="brand" href="index.html">Burak Tufan<span>.</span></a>
       <nav class="topnav" aria-label="Ana menü">
-        <a href="index.html#isler">İşler</a>
-        <a href="index.html#yaklasim">Yaklaşım</a>
+        <a href="index.html#projeler">Projeler</a>
+        <a href="index.html#hakkimda">Hakkımda</a>
         <a href="index.html#iletisim">İletişim</a>
       </nav>
     </div>
@@ -35,208 +35,96 @@
   <main id="main">
     <header class="case-head">
       <div class="wrap">
-        <a class="back-link" href="index.html#isler">← Tüm işler</a>
+        <a class="back-link" href="index.html#projeler">← Projeler</a>
         <h1>Tower Ascent</h1>
-        <div class="case-head-grid">
-          <p class="lede">
-            Dikey mobil ekran için tasarlanmış, katmanlı platform mekaniklerini faz tabanlı boss
-            karşılaşmalarıyla birleştiren bir 2D platformer. Hedef: iki başparmakla rahat oynanan
-            sade bir girdi şemasını, ilerledikçe derinleşen bir zorluk eğrisine oturtmak.
-          </p>
-          <dl class="specs">
-            <dt>Platform</dt><dd>Android, dikey ekran, dokunmatik</dd>
-            <dt>Tür</dt><dd>2D dikey platformer, boss karşılaşmaları</dd>
-            <dt>Motor</dt><dd>Unity</dd>
-            <dt>Rol</dt><dd>Solo geliştirici: game design, level design, 2D art, UI/UX</dd>
-            <dt>Kapsam</dt><dd>35 kule, 4 boss, Sonsuz Kule modu, TR/EN</dd>
-            <dt>Durum</dt><dd>Yayına hazır beta</dd>
-          </dl>
-        </div>
+        <p class="case-pitch">İki başparmakla oynanan, ilerledikçe derinleşen bir dikey platformer.</p>
+        <dl class="facts">
+          <div><dt>Rol</dt><dd>Solo geliştirici</dd></div>
+          <div><dt>Platform</dt><dd>Android, dikey</dd></div>
+          <div><dt>Motor</dt><dd>Unity</dd></div>
+          <div><dt>Durum</dt><dd>Yayına hazır beta</dd></div>
+        </dl>
       </div>
     </header>
 
     <div class="wrap">
-      <figure class="case-cover">
-        <img class="zoomable" src="assets/img/tower-ascent/cover.webp" width="1600" height="900"
-             alt="Tower Ascent: ana menü, kule tırmanışı ve Fırtına Gözcüsü boss karşılaşması">
+      <figure class="case-cover phones">
+        <img src="assets/img/tower-ascent/tower-34.webp" width="720" height="1600" alt="Kule 34 tırmanışı">
+        <img src="assets/img/tower-ascent/menu.webp" width="720" height="1600" alt="Ana menü">
+        <img src="assets/img/tower-ascent/boss-final.webp" width="720" height="1600" alt="Son Muhafız boss karşılaşması">
       </figure>
 
-      <section class="chapter">
-        <div class="chapter-side"><span class="label">01 · Çekirdek döngü</span></div>
-        <div class="prose">
-          <h2>Düşmek cezalandırmaz, yükseklik kaybettirir</h2>
-          <p>
-            Kule içinde ıskalanan bir zıplama can götürmez; oyuncu alttaki platforma düşer ve
-            kaybettiği yüksekliği geri tırmanır. Bu karar mobilde deneme–yanılmayı ucuzlatıyor:
-            ceza süre ve mesafe, öfke değil. Can yalnızca kule zirvesindeki boss arenasında anlam kazanıyor.
-          </p>
-          <ul>
-            <li><strong>Tırman → zirve arenası → boss → sonraki kule.</strong> Her kule kısa ve el yapımı; kayıt kule kimliklerine bağlı.</li>
-            <li><strong>Yetenekler kalıcı.</strong> Çift zıplama 3. kulenin, duvara tutunma 25. kulenin ödülü. Kazanılan yetenek eski kulelerde ve Sonsuz Kule'de de geçerli, bu da eski kulelere farklı rotalarla dönmeyi teşvik ediyor.</li>
-            <li><strong>Sonsuz Kule.</strong> Final boss yenilince açılıyor: tohumlu, prosedürel bölümler ve aşağıdan hızlanarak yükselen lav. Lava tek temas oyunu bitirir; rekor yükseklik kaydedilir.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="chapter">
-        <div class="chapter-side"><span class="label">02 · Level design</span></div>
-        <div>
-          <div class="prose">
-            <h2>Önce tek başına tanıt, sonra birlikte sına</h2>
-            <p>
-              Her platform türü işlevini metne ihtiyaç duymadan, renk ve sembolle anlatıyor.
-              Kampanya her yeni türü önce sade bir kulede tek başına tanıtıyor, ileri kulelerde ise
-              türleri aynı rotada üst üste bindiriyor. Aşağıdaki şemalar oyunun kule tanımı
-              dosyalarından birebir çizildi.
-            </p>
-          </div>
-          <div class="towers fig-row">
-            <figure>
-              <img class="map zoomable" src="assets/maps/tower-22.svg" width="252" height="520" alt="Kule 22 yerleşim şeması">
-              <figcaption><b>Kule 22</b>: zıplatıcı platform tanıtımı. İki zıplatıcı ve bir hareketli platform, aralarda güvenli statik sahanlıklar.</figcaption>
-            </figure>
-            <figure>
-              <img class="map zoomable" src="assets/maps/tower-23.svg" width="252" height="580" alt="Kule 23 yerleşim şeması">
-              <figcaption><b>Kule 23</b>: zamanlı tehlike tanıtımı. Dört tehlike, her biri bir dinlenme sahanlığıyla ayrılıyor.</figcaption>
-            </figure>
-            <figure>
-              <img class="map zoomable" src="assets/maps/tower-34.svg" width="252" height="880" alt="Kule 34 yerleşim şeması">
-              <figcaption><b>Kule 34</b>: finalden önceki sınav. Zıplatıcı, hareketli, kaybolan platform ve zamanlı tehlike tek rotada.</figcaption>
-            </figure>
-          </div>
-          <ul class="legend" aria-label="Şema açıklaması">
-            <li><span class="swatch"></span>statik</li>
-            <li><span class="swatch blue"></span>hareketli (ok: güzergâh)</li>
-            <li><span class="swatch green"></span>zıplatıcı</li>
-            <li><span class="swatch dashed"></span>kaybolan</li>
-            <li><span class="swatch rust"></span>zamanlı tehlike</li>
-            <li>○ başlangıç · ⌂ zirve kapısı</li>
-          </ul>
-
-          <div class="fig-grid fig-row" style="--cols: 3">
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/tower-22.webp" width="720" height="1600" loading="lazy"
-                   alt="Kule 22 oyun içi: hareketli ve zıplatıcı platformlar">
-              <figcaption>Kule 22: <code>&lt; &gt;</code> işareti hareketli, yay sembolü zıplatıcı platform.</figcaption>
-            </figure>
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/tower-23.webp" width="720" height="1600" loading="lazy"
-                   alt="Kule 23 oyun içi: zamanlı tehlike sütunları">
-              <figcaption>Kule 23: tehlike, aktif olmadan önce uyarı süresiyle kendini belli ediyor.</figcaption>
-            </figure>
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/tower-34.webp" width="720" height="1600" loading="lazy"
-                   alt="Kule 34 oyun içi: kaybolan platformlar">
-              <figcaption>Kule 34: kaybolan platformlar bekleme süresini kısıtlayıp karar hızını öne çıkarıyor.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter">
-        <div class="chapter-side"><span class="label">03 · Öğretme</span></div>
-        <div>
-          <div class="prose">
-            <h2>Ders, oyuncu gerçekten yaptığında ilerliyor</h2>
-            <p>
-              Kritik anlarda kısa yönlendirme bantları ve sahnedeki görsel işaretler birlikte
-              çalışıyor; akış bölünmüyor. Duvara tutunmayı öğreten <strong>Kule 26, “İlk Tutunuş”</strong>
-              bunun en sade örneği: yalnızca iki statik platform ve sağ duvarda tek bir işaretli şerit var.
-            </p>
-            <ul>
-              <li>İlk kart “Duvara tutun” diyor. İkinci kart (“Duvardan zıpla”) süre dolunca ya da “Anladım”a basılınca değil, oyun oyuncunun duvara <em>gerçekten</em> tutunduğunu algıladığında açılıyor.</li>
-              <li>Hedef platform, çift zıplamanın ulaşabileceği en yüksek noktanın biraz üstüne konuldu. Böylece oyuncu eski yetenekle hile yapamıyor, yeni hareketi kullanmak zorunda kalıyor.</li>
-              <li>Iskalayan oyuncu güvenli başlangıç platformuna düşüyor; deneme maliyeti birkaç saniye.</li>
-            </ul>
-          </div>
-          <div class="fig-grid fig-row" style="--cols: 3">
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/hint-card.webp" width="720" height="1600" loading="lazy"
-                   alt="Oyun içi ipucu kartı: final boss öncesi kısa yönlendirme">
-              <figcaption>Bağlamsal ipucu kartı: tek cümlelik görev, tek düğme.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter">
-        <div class="chapter-side"><span class="label">04 · Boss tasarımı</span></div>
-        <div>
-          <div class="prose">
-            <h2>Küçük ekranda bile okunabilen bir sonraki hamle</h2>
-            <p>
-              Kule sonu karşılaşmaları, tırmanışta öğrenilen hareketleri sınayan kapalı arenalar.
-              Boss'a yalnızca savunmasız evresinde, üstten basarak (stomp) hasar veriliyor; bu yüzden
-              her evre hem renkle hem sembolle sahnede kodlandı. Ara boss <strong>Fırtına Gözcüsü</strong>
-              altı durumlu bir döngüde çalışıyor:
-            </p>
-          </div>
-          <ol class="states" aria-label="Fırtına Gözcüsü durum makinesi">
-            <li><small>01</small><b>Idle</b><span>Arena okunur, oyuncu konum alır.</span></li>
-            <li><small>02</small><b>Wind-up</b><span>Telegraf: girdap yüklenir, saldırı yönü belli olur.</span></li>
-            <li><small>03</small><b>Attack</b><span>Rüzgâr dalgası; etki alanı sahnede çizili.</span></li>
-            <li class="is-open"><small>04</small><b>Vulnerable</b><span>Tepedeki stomp hedefi yanar. Tek hasar penceresi.</span></li>
-            <li><small>05</small><b>Phase 2</b><span>Güçlenmiş (empowered) döngü; aynı dil, daha yüksek baskı.</span></li>
-            <li><small>06</small><b>Defeated</b><span>Zirve kapısı açılır.</span></li>
-          </ol>
-
-          <figure>
-            <img class="zoomable frame" src="assets/img/tower-ascent/storm-watcher-sheet.webp" width="1448" height="1086" loading="lazy"
-                 alt="Fırtına Gözcüsü boss tasarım sayfası: altı davranış durumu, efektler, stomp hedefi ve renk paleti">
-            <figcaption><b>Fırtına Gözcüsü tasarım sayfası</b>: altı davranış durumu, efekt dili, zayıf nokta işareti ve renk/motif paleti.</figcaption>
-          </figure>
-
-          <div class="fig-grid fig-row" style="--cols: 3">
-            <figure>
-              <img class="zoomable frame" src="assets/img/tower-ascent/stone-guardian-states.webp" width="1122" height="1153" loading="lazy"
-                   alt="Çakıl Koruyucusu: hazırlık ve savunmasız durum okunabilirlik çalışması">
-              <figcaption>Çakıl Koruyucusu: hazırlık (wind-up) ve savunmasız (stomp) durum çalışması.</figcaption>
-            </figure>
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/boss-storm.webp" width="720" height="1600" loading="lazy"
-                   alt="Fırtına Gözcüsü Evre 1 karşılaşması">
-              <figcaption>Evre 1: can/evre HUD'ı üstte, çift zıplama yönlendirmesi sahnede.</figcaption>
-            </figure>
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/boss-final.webp" width="720" height="1600" loading="lazy"
-                   alt="Son Muhafız karşılaşması">
-              <figcaption>Son Muhafız: yükselen tehlike alanı oyuncuyu dikey konumlanmaya zorluyor.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter">
-        <div class="chapter-side"><span class="label">05 · 2D art ve UI/UX</span></div>
-        <div>
-          <div class="prose">
-            <h2>Menüde sıcak, kulede yüksek kontrast</h2>
-            <ul>
-              <li><strong>Görsel kontrast stratejisi.</strong> Ana menü ve bölüm seçiminde sıcak, davetkâr bir illüstrasyon dili; kule içinde ise koyu arka plan. Karakter, platform türleri ve saldırı efektleri en yüksek kontrastla öne çıkıyor.</li>
-              <li><strong>Bilgi mimarisi.</strong> “Kule Yolculuğu” ekranı aktif koşuyu, tamamlanan kuleleri, kat sayısını ve koruyucu bilgisini tek ekranda sıralıyor; “Devam Et / Yeniden Başlat” kısayolları sürtünmeyi azaltıyor.</li>
-              <li><strong>Mobil ergonomi.</strong> Yön ve zıplama düğmeleri alt köşelerde, geniş dokunma alanlı; durum bilgisi görüş alanını daraltmayacak şekilde üst bantta.</li>
-            </ul>
-          </div>
-          <div class="fig-grid fig-row" style="--cols: 3">
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/menu.webp" width="720" height="1600" loading="lazy" alt="Tower Ascent ana menüsü">
-              <figcaption>Ana menü: kule odak noktası, net eylem hiyerarşisi, rekor özeti.</figcaption>
-            </figure>
-            <figure class="phone">
-              <img class="zoomable" src="assets/img/tower-ascent/level-select.webp" width="720" height="1600" loading="lazy" alt="Kule Yolculuğu bölüm seçim ekranı">
-              <figcaption>Kule Yolculuğu: ilerleme rozetleri, aktif koşu işareti, alt detay paneli.</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-    </div>
-
-    <nav class="next-case" aria-label="Sonraki proje">
-      <div class="wrap">
-        <span class="label">Sonraki proje</span><br>
-        <a href="ashen-desert.html">Ashen Desert →</a>
+      <div class="numbers">
+        <div><b>35</b><span>el yapımı kule</span></div>
+        <div><b>4</b><span>boss karşılaşması</span></div>
+        <div><b>2</b><span>kalıcı yetenek</span></div>
+        <div><b>TR/EN</b><span>yerelleştirme</span></div>
       </div>
-    </nav>
+
+      <section class="beat">
+        <div class="beat-text">
+          <span class="kicker">Çekirdek döngü</span>
+          <h2>Düşmek can götürmez, yükseklik kaybettirir.</h2>
+          <p>Iskalanan zıplamanın bedeli süre ve mesafe. Mobilde deneme–yanılma ucuz kalıyor; can yalnızca boss arenasında önemli.</p>
+        </div>
+        <div class="shots two">
+          <figure><img class="zoomable" src="assets/img/tower-ascent/tower-22.webp" width="720" height="1600" loading="lazy" alt="Kule 22: hareketli ve zıplatıcı platformlar"><figcaption>Kule 22</figcaption></figure>
+          <figure><img class="zoomable" src="assets/img/tower-ascent/tower-23.webp" width="720" height="1600" loading="lazy" alt="Kule 23: zamanlı tehlike"><figcaption>Kule 23</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="beat stack">
+        <div class="beat-text">
+          <span class="kicker">Level design</span>
+          <h2>Önce tek başına tanıt, sonra birlikte sına.</h2>
+          <p>Her platform türü işlevini renk ve sembolle anlatıyor. Şemalar oyunun kule tanım dosyalarından çizildi.</p>
+        </div>
+        <div>
+          <div class="maps">
+            <figure><img class="map zoomable" src="assets/maps/tower-22.svg" width="252" height="520" loading="lazy" alt="Kule 22 yerleşim şeması: zıplatıcı platform tanıtımı"><figcaption>22 · zıplatıcı tanıtımı</figcaption></figure>
+            <figure><img class="map zoomable" src="assets/maps/tower-23.svg" width="252" height="580" loading="lazy" alt="Kule 23 yerleşim şeması: zamanlı tehlike tanıtımı"><figcaption>23 · zamanlı tehlike</figcaption></figure>
+            <figure><img class="map zoomable" src="assets/maps/tower-34.svg" width="252" height="880" loading="lazy" alt="Kule 34 yerleşim şeması: tüm mekanikler bir arada"><figcaption>34 · hepsi bir arada</figcaption></figure>
+          </div>
+          <ul class="legend" aria-label="Şema renkleri">
+            <li><i style="background:#a7c3e8"></i>statik</li>
+            <li><i style="background:#38d2ff"></i>hareketli</li>
+            <li><i style="background:#8ff0c8"></i>zıplatıcı</li>
+            <li><i style="border:1.5px dashed #a7c3e8"></i>kaybolan</li>
+            <li><i style="background:#ff9e80"></i>zamanlı tehlike</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="beat">
+        <div class="beat-text">
+          <span class="kicker">Boss tasarımı</span>
+          <h2>Boss'lar ezberlenmez, okunur.</h2>
+          <p>Her saldırı önce kendini gösteriyor; arena oyuncuya güvenli bir cevap alanı bırakıyor.</p>
+        </div>
+        <div class="shots two">
+          <figure><img class="zoomable" src="assets/img/tower-ascent/boss-storm.webp" width="720" height="1600" loading="lazy" alt="Fırtına Gözcüsü arenası"><figcaption>Fırtına Gözcüsü · Kule 25</figcaption></figure>
+          <figure><img class="zoomable" src="assets/img/tower-ascent/boss-final.webp" width="720" height="1600" loading="lazy" alt="Son Muhafız: fırtına yükleniyor uyarısı"><figcaption>Son Muhafız · Kule 35</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="beat">
+        <div class="beat-text">
+          <span class="kicker">UI / UX</span>
+          <h2>Menüde sıcak, kulede yüksek kontrast.</h2>
+          <p>Kontroller alt köşelerde, durum bilgisi üst bantta. Yeni mekanik, oyuncu ona geldiği anda tek kartla anlatılıyor.</p>
+        </div>
+        <div class="shots three">
+          <figure><img class="zoomable" src="assets/img/tower-ascent/menu.webp" width="720" height="1600" loading="lazy" alt="Ana menü"><figcaption>Ana menü</figcaption></figure>
+          <figure><img class="zoomable" src="assets/img/tower-ascent/level-select.webp" width="720" height="1600" loading="lazy" alt="Bölüm seçimi: Kule Yolculuğu"><figcaption>Bölüm seçimi</figcaption></figure>
+          <figure><img class="zoomable" src="assets/img/tower-ascent/hint-card.webp" width="720" height="1600" loading="lazy" alt="Son boss öncesi ipucu kartı"><figcaption>İpucu kartı</figcaption></figure>
+        </div>
+      </section>
+
+      <a class="next-case" href="ashen-desert.html">
+        <div><span class="kicker">Sonraki proje</span><strong>Ashen Desert</strong></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
   </main>
 
   <footer class="site-foot">
@@ -245,7 +133,6 @@
       <a href="mailto:buraktufan002@gmail.com">buraktufan002@gmail.com</a>
     </div>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
